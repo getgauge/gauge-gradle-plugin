@@ -6,8 +6,8 @@ import java.util.Arrays;
 
 public enum GradleTestVersion {
     v7_6("7.6.6", 8, 19), // Jul 2025
-    v8_14("8.14.5", 8, 25), // May 2026
-    vCURRENT(GradleVersion.current().getVersion(), 17, 26);
+    v8_14("8.14.8", 8, 25), // Nov 2026
+    vCURRENT(GradleVersion.current().getVersion(), 17, 27);
 
     final String version;
     final int minJdk;
