@@ -9,7 +9,7 @@ updates:
         patterns:
         - "*"
   - package-ecosystem: gradle
-    directory: "plugin/"
+    directory: "/"
     schedule:
       interval: monthly
     groups:
